@@ -1,0 +1,9 @@
+COLORES APP:
+
+2A134A (morado oscuro)
+9500FF (morado claro)
+555555 (gris)
+
+(Degrade lineal)
+0% DEAFFF 100%
+56% 773DC7 100%
